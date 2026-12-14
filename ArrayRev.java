@@ -41,6 +41,7 @@ public class ArrayRev {
 		for(int i:temp) {
 			
 			System.out.print(i +" \t ");
+			
 		}
 
 	}

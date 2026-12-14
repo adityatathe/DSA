@@ -37,7 +37,7 @@ public class ElementCount {
 		
 		System.out.println("\t "+count(arr1,target));
 		
-	
-		
+	System.out.println(count(arr1,9));
+		;
 	}
 }
